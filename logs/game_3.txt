@@ -1,0 +1,33 @@
+2026-01-20 19:02:46 - INFO - 🎮 Game started: 1 rounds, max 10 turns per round
+2026-01-20 19:02:46 - INFO - 📍 Round 1 started
+2026-01-20 19:02:46 - INFO - 🔐 Round 1: Secret = 8675
+2026-01-20 19:02:46 - INFO - 🎯 Round 1, Turn 1: Guess = 5678
+2026-01-20 19:02:46 - INFO - 📊 Round 1, Turn 2: 2 bulls, 2 cows
+2026-01-20 19:02:46 - INFO - 🎯 Round 1, Turn 2: Guess = 9012
+2026-01-20 19:02:46 - INFO - 📊 Round 1, Turn 3: 0 bulls, 0 cows
+2026-01-20 19:02:46 - INFO - 🎯 Round 1, Turn 3: Guess = 3456
+2026-01-20 19:02:46 - INFO - 📊 Round 1, Turn 4: 0 bulls, 2 cows
+2026-01-20 19:02:46 - INFO - 🎯 Round 1, Turn 4: Guess = 7890
+2026-01-20 19:02:46 - INFO - 📊 Round 1, Turn 5: 0 bulls, 2 cows
+2026-01-20 19:02:46 - INFO - 🎯 Round 1, Turn 5: Guess = 0123
+2026-01-20 19:02:46 - INFO - 📊 Round 1, Turn 6: 0 bulls, 0 cows
+2026-01-20 19:02:46 - INFO - 🎯 Round 1, Turn 6: Guess = 4680
+2026-01-20 19:02:46 - INFO - 📊 Round 1, Turn 7: 1 bulls, 1 cows
+2026-01-20 19:02:46 - INFO - 🎯 Round 1, Turn 7: Guess = 1357
+2026-01-20 19:02:46 - INFO - 📊 Round 1, Turn 8: 0 bulls, 2 cows
+2026-01-20 19:02:46 - INFO - 🎯 Round 1, Turn 8: Guess = 2468
+2026-01-20 19:02:46 - INFO - 📊 Round 1, Turn 9: 0 bulls, 2 cows
+2026-01-20 19:02:46 - INFO - 🎯 Round 1, Turn 9: Guess = 3579
+2026-01-20 19:02:46 - INFO - 📊 Round 1, Turn 10: 1 bulls, 1 cows
+2026-01-20 19:02:46 - INFO - 🎯 Round 1, Turn 10: Guess = 4681
+2026-01-20 19:02:46 - INFO - 📊 Round 1, Turn 11: 1 bulls, 1 cows
+2026-01-20 19:02:46 - INFO - ⏰ Round 1 ended in timeout after 10 turns
+2026-01-20 19:02:46 - INFO - 📋 Game Summary:
+2026-01-20 19:02:46 - INFO -    Total rounds: 1
+2026-01-20 19:02:46 - INFO -    CodeBreaker wins: 0
+2026-01-20 19:02:46 - INFO -    CodeMaker wins: 0
+2026-01-20 19:02:46 - INFO -    Timeouts: 1
+2026-01-20 19:02:46 - INFO - .2f
+2026-01-20 19:02:46 - INFO -    Total invalid attempts: 0
+2026-01-20 19:02:46 - INFO - .2f
+2026-01-20 19:02:46 - INFO - 📄 Detailed summary saved to reports/summary_20260120_190246.md

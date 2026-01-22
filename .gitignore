@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Logs: keep deliverable logs, ignore timestamped runs
+logs/game_*.txt
+!logs/game_1.txt
+!logs/game_2.txt
+!logs/game_3.txt
+
+# Reports: generated artifacts
+reports/
+
+# Temporary
+*.tmp

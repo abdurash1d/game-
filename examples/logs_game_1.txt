@@ -1,0 +1,48 @@
+2024-01-20 10:30:15 - INFO - 🎮 Game started: 3 rounds, max 10 turns per round
+2024-01-20 10:30:15 - INFO - 📍 Round 1 started
+2024-01-20 10:30:16 - INFO - 🔐 Round 1: Secret generated (****)
+2024-01-20 10:30:17 - INFO - 🎯 Round 1, Turn 1: Guess = 1234
+2024-01-20 10:30:18 - INFO - 📊 Round 1, Turn 1: 1 bulls, 1 cows
+2024-01-20 10:30:19 - INFO - 🎯 Round 1, Turn 2: Guess = 1567
+2024-01-20 10:30:20 - INFO - 📊 Round 1, Turn 2: 0 bulls, 2 cows
+2024-01-20 10:30:21 - INFO - 🎯 Round 1, Turn 3: Guess = 2589
+2024-01-20 10:30:22 - INFO - 📊 Round 1, Turn 3: 2 bulls, 0 cows
+2024-01-20 10:30:23 - INFO - 🎯 Round 1, Turn 4: Guess = 2680
+2024-01-20 10:30:24 - INFO - 📊 Round 1, Turn 4: 3 bulls, 0 cows
+2024-01-20 10:30:25 - INFO - 🎯 Round 1, Turn 5: Guess = 2681
+2024-01-20 10:30:26 - INFO - 🏆 Round 1 won by CodeBreaker in 5 turns!
+2024-01-20 10:30:26 - INFO - 📍 Round 2 started
+2024-01-20 10:30:27 - INFO - 🔐 Round 2: Secret generated (****)
+2024-01-20 10:30:28 - INFO - 🎯 Round 2, Turn 1: Guess = 1357
+2024-01-20 10:30:29 - INFO - 📊 Round 2, Turn 1: 0 bulls, 1 cows
+2024-01-20 10:30:30 - INFO - 🎯 Round 2, Turn 2: Guess = 2468
+2024-01-20 10:30:31 - INFO - 📊 Round 2, Turn 2: 1 bulls, 0 cows
+2024-01-20 10:30:32 - INFO - 🎯 Round 2, Turn 3: Guess = 2469
+2024-01-20 10:30:33 - INFO - 📊 Round 2, Turn 3: 1 bulls, 1 cows
+2024-01-20 10:30:34 - INFO - 🎯 Round 2, Turn 4: Guess = 2460
+2024-01-20 10:30:35 - INFO - 📊 Round 2, Turn 4: 2 bulls, 0 cows
+2024-01-20 10:30:36 - INFO - 🎯 Round 2, Turn 5: Guess = 2461
+2024-01-20 10:30:37 - INFO - 📊 Round 2, Turn 5: 1 bulls, 1 cows
+2024-01-20 10:30:38 - INFO - 🎯 Round 2, Turn 6: Guess = 2463
+2024-01-20 10:30:39 - INFO - 📊 Round 2, Turn 6: 2 bulls, 1 cows
+2024-01-20 10:30:40 - INFO - 🎯 Round 2, Turn 7: Guess = 2465
+2024-01-20 10:30:41 - INFO - ⏰ Round 2 ended in timeout after 7 turns
+2024-01-20 10:30:41 - INFO - 📍 Round 3 started
+2024-01-20 10:30:42 - INFO - 🔐 Round 3: Secret generated (****)
+2024-01-20 10:30:43 - INFO - 🎯 Round 3, Turn 1: Guess = 9876
+2024-01-20 10:30:44 - INFO - 📊 Round 3, Turn 1: 0 bulls, 0 cows
+2024-01-20 10:30:45 - INFO - 🎯 Round 3, Turn 2: Guess = 5432
+2024-01-20 10:30:46 - INFO - 📊 Round 3, Turn 2: 1 bulls, 1 cows
+2024-01-20 10:30:47 - INFO - 🎯 Round 3, Turn 3: Guess = 5410
+2024-01-20 10:30:48 - INFO - 📊 Round 3, Turn 3: 2 bulls, 1 cows
+2024-01-20 10:30:49 - INFO - 🎯 Round 3, Turn 4: Guess = 5413
+2024-01-20 10:30:50 - INFO - 🏆 Round 3 won by CodeBreaker in 4 turns!
+2024-01-20 10:30:50 - INFO - 📋 Game Summary:
+2024-01-20 10:30:50 - INFO -    Total rounds: 3
+2024-01-20 10:30:50 - INFO -    CodeBreaker wins: 2
+2024-01-20 10:30:50 - INFO -    CodeMaker wins: 0
+2024-01-20 10:30:50 - INFO -    Timeouts: 1
+2024-01-20 10:30:50 - INFO -    Average turns per round: 5.33
+2024-01-20 10:30:50 - INFO -    Total invalid attempts: 0
+2024-01-20 10:30:50 - INFO -    Total duration: 35.67 seconds
+2024-01-20 10:30:50 - INFO - 📄 Detailed summary saved to reports/summary_20240120_103050.md
